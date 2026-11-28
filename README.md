@@ -154,3 +154,7 @@ Sidrane)
 * p. 478: Change call to `phenotype` to `decode` (thanks to Shogo Kishimoto)
 * p. 480: Ex 20.10 solution: Change p_F, p_I to w_F, w_I (thanks to Shogo Kishimoto)
 * p. 495: Change "BGFS" to "BFGS" (thanks to Martijn Ruppert)
+
+## Second Edition, First Printing
+
+* p. 208: Sol 10.16: Lagrange multiplier condition is not a necessary condition for optimality. (Thanks to Chetaine Younes)
