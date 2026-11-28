@@ -159,4 +159,5 @@ Sidrane)
 
 ## Second Edition, First Printing
 
-* p. 208: Sol 10.16: Lagrange multiplier condition is not a necessary condition for optimality. (Thanks to Chetaine Younes)
+* p. 208: Sol 10.16: Lagrange multiplier condition is not a necessary condition for optimality (Thanks to Chetaine Younes)
+* p. 214: Eq 11.15: Duality gap is respect to x, not p, and requires convexity (Thanks to Chetaine Younes)
