@@ -1,6 +1,8 @@
 # algforopt-errata
 
-Errata for the *First Edition* of the Algorithms for Optimization book
+Errata for the *First Edition* of the Algorithms for Optimization book.
+
+When filing issues, please submit one issue per potential problem.
 
 ## First printing
 
