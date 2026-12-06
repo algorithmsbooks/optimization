@@ -161,5 +161,6 @@ Sidrane)
 
 * p. 208: Sol 10.16: Lagrange multiplier condition is not a necessary condition for optimality (Thanks to Chetaine Younes)
 * p. 214: Eq 11.15: Duality gap is respect to x, not p, and requires convexity (Thanks to Chetaine Younes)
+* p. 222: Footnote 14: Citation page range should be 337-356 (Thanks to Chetaine Younes)
 * p. 290: Eq 13.63: The comment is explicitly about the inner minimization over x (Thanks to Chetaine Younes)
 * p. 456: Eq 21.45 and 21.53: Drop the leading LHS quantity to focus on posterior variance (Thanks to Chetaine Younes)
