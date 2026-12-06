@@ -159,6 +159,7 @@ Sidrane)
 
 ## Second Edition, First Printing
 
+* p. 124: Footnote 7: Citation needs an 's' in "Applications" (Thanks to Chetaine Younes)
 * p. 208: Sol 10.16: Lagrange multiplier condition is not a necessary condition for optimality (Thanks to Chetaine Younes)
 * p. 214: Eq 11.15: Duality gap is respect to x, not p, and requires convexity (Thanks to Chetaine Younes)
 * p. 222: Footnote 14: Citation page range should be 337-356 (Thanks to Chetaine Younes)
