@@ -7,12 +7,15 @@ When filing issues, please submit one issue per potential problem.
 ## Second Edition
 
 * p. 124: Footnote 7: Citation needs an 's' in "Applications" (Thanks to Chetaine Younes)
+* p. 152: Fig 8.8: The weights should be normalized to sum to 1. Updated the figure to reflect this change, using new samples
+* p. 153: Alg 8.10: Change `normalize!(ws)` to `normalize!(ws, 1)` so that the weights sum to 1
+* p. 157: Alg 8.11: Change `normalize!(ws)` to `normalize!(ws, 1)` so that the weights sum to 1. Added to the caption that the default step factors require n^2 > 2 + m_eff
+* p. 158: Fig 8.10: Updated to reflect the change to the weights in Alg 8.11
 * p. 208: Sol 10.16: Lagrange multiplier condition is not a necessary condition for optimality (Thanks to Chetaine Younes)
 * p. 214: Eq 11.15: Duality gap is respect to x, not p, and requires convexity (Thanks to Chetaine Younes)
 * p. 222: Footnote 14: Citation page range should be 337-356 (Thanks to Chetaine Younes)
 * p. 290: Eq 13.63: The comment is explicitly about the inner minimization over x (Thanks to Chetaine Younes)
 * p. 456: Eq 21.45 and 21.53: Drop the leading LHS quantity to focus on posterior variance (Thanks to Chetaine Younes)
-
 
 ## First Edition
 
