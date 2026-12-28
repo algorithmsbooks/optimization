@@ -1,10 +1,22 @@
-# algforopt-errata
+# Algorithms for Optimization errata
 
-Errata for the *First Edition* of the Algorithms for Optimization book.
+Errata for the *Algorithms for Optimization* book.
 
 When filing issues, please submit one issue per potential problem.
 
-## First printing
+## Second Edition
+
+* p. 124: Footnote 7: Citation needs an 's' in "Applications" (Thanks to Chetaine Younes)
+* p. 208: Sol 10.16: Lagrange multiplier condition is not a necessary condition for optimality (Thanks to Chetaine Younes)
+* p. 214: Eq 11.15: Duality gap is respect to x, not p, and requires convexity (Thanks to Chetaine Younes)
+* p. 222: Footnote 14: Citation page range should be 337-356 (Thanks to Chetaine Younes)
+* p. 290: Eq 13.63: The comment is explicitly about the inner minimization over x (Thanks to Chetaine Younes)
+* p. 456: Eq 21.45 and 21.53: Drop the leading LHS quantity to focus on posterior variance (Thanks to Chetaine Younes)
+
+
+## First Edition
+
+### First printing
 
 * p. 10: Eq 1.14 and 1.16 should use x* in x*+hy (thanks to Chris Peel)
 * p. 38: Figure 3.6: F_2 should be F_3 and F_3 should be F_4 (thanks to Zdeněk Hurák)
@@ -39,7 +51,7 @@ When filing issues, please submit one issue per potential problem.
 * p. 459: Ex. 11.3: solution should be "We can add a slack variable $x_3$ and split $x_1$ and $x_2$ into $x_1^+$, $x_1^-$, $x_2^+$, and $x_2^-$. We minimize $6x_1^+ - 6x_1^- + 5x_2^+ - 5x_2^-$ subject to the constraints $-3x_1 + 2x_2 + x_3 = -5$ and $x_1^+, x_1^-, x_2^+, x_2^-, x_3 \geq 0$." (thanks to Jimin Park)
 * p. 463: Ex. 13.2: The probability converges to one. (thanks to Wouter Van Gijseghem and Jacob West)
 
-### Minor
+#### Minor
 * p. 46: Change Eq 3.14 to use y_min on both sides for consistency
 * Example 4.2: "satisfied" is twice misspelled as "satisifed."
 * Fig 4.9: Needs one more iteration to get to x^10.
@@ -49,7 +61,7 @@ When filing issues, please submit one issue per potential problem.
 * p. 347: In Example 19.3, in the last array of equations, the right pair had too much space before the equals sign.
 * The latest version of Julia includes Iterators in Base, so `product` can be accessed via `Iterators.product`.
 
-## Second printing
+### Second printing
 
 * p.  2: Drop "al-" in "al-Kit\={a}b al-jabr wal-muq\={a}bala" (thanks to Tarek Zougari)
 * p. 38: The right-hand side of Eq 3.3 should use n and n-1 rather than n+1 and n (thanks to Tarek Zougari)
@@ -157,11 +169,4 @@ Sidrane)
 * p. 480: Ex 20.10 solution: Change p_F, p_I to w_F, w_I (thanks to Shogo Kishimoto)
 * p. 495: Change "BGFS" to "BFGS" (thanks to Martijn Ruppert)
 
-## Second Edition, First Printing
 
-* p. 124: Footnote 7: Citation needs an 's' in "Applications" (Thanks to Chetaine Younes)
-* p. 208: Sol 10.16: Lagrange multiplier condition is not a necessary condition for optimality (Thanks to Chetaine Younes)
-* p. 214: Eq 11.15: Duality gap is respect to x, not p, and requires convexity (Thanks to Chetaine Younes)
-* p. 222: Footnote 14: Citation page range should be 337-356 (Thanks to Chetaine Younes)
-* p. 290: Eq 13.63: The comment is explicitly about the inner minimization over x (Thanks to Chetaine Younes)
-* p. 456: Eq 21.45 and 21.53: Drop the leading LHS quantity to focus on posterior variance (Thanks to Chetaine Younes)
